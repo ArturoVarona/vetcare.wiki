@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="URL_DEL_LOGO" alt="VetCare" width="250">
+</p>
 
 # VetCare | Sistema de Gestión Veterinaria
 
