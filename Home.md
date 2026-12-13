@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ArturoVarona/vetcare/main/src/main/resources/images/logo.png" alt="VetCare Logo" width="300">
+  <img src="https://raw.githubusercontent.com/ArturoVarona/vetcare/refs/heads/feature/role-based-access/src/main/resources/images/logo.png" alt="VetCare Logo" width="300">
 </p>
 
 # VetCare | Sistema de Gestión Veterinaria
